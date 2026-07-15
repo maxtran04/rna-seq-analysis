@@ -1,0 +1,27 @@
+# Raw data - all top-level folders (UUID-named GDC download folders, venv, etc.)
+# This repo is meant to be flat files only at the root, so ignore every directory.
+*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# GDC download tool and metadata
+gdc-client
+gdc-client.exe
+gdc_manifest*
+gdc_sample_sheet*.tsv
+
+# Large generated data files - regenerate from the notebook instead of tracking
+count_matrix.csv
+labels.csv
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
